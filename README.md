@@ -2,14 +2,13 @@
 
 Hi 👋, I'm **Abdul Khaliq**
 
-💻 **Web Developer | React.js Developer | ASP.NET Core | REST APIs | SQL
-Server | SSRS **
+💻 **Web Developer | React.js Developer | ASP.NET Core | REST APIs | SQLServer | SSRS**
 
 🎓 BS Data Science Student at the University of Agriculture, Faisalabad
 
 🚀 Passionate about building responsive, scalable, and user-friendly web applications.
 
-🌱 Currently learning **Backend Development, System Design, and AI Integration.**
+🌱 Currently Working on **Backend Development, System Design, and AI Integration.**
 
 💼 Frontend Developer at **JSY Systems**, building React.js applications and integrating them with ASP.NET Core Web APIs.
 
@@ -23,7 +22,7 @@ Server | SSRS **
 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/abdulkhaliq918)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/abdulkhaliq.918)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdul-khaliq-makdev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdul-khaliq-dev918)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulkhaliq00918@gmail.com)
 
 ---
@@ -48,17 +47,6 @@ Server | SSRS **
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens)
-
----
-
-# 🚀 Featured Projects
-
-- 🎫 Event Management System
-- 🏢 HRM System
-- 🍽️ Restaurant Management System
-- 🧾 Invoice Management System
-- 📚 Study Notes App
-- 📧 Email Spam Classifier
 
 ---
 
