@@ -2,7 +2,7 @@
 
 Hi 👋, I'm **Abdul Khaliq**
 
-💻 *Web Developer | React.js Developer | ASP.NET Core | REST APIs | SQL
+💻 **Web Developer | React.js Developer | ASP.NET Core | REST APIs | SQL
 Server | SSRS **
 
 🎓 BS Data Science Student at the University of Agriculture, Faisalabad
