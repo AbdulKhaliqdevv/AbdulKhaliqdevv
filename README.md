@@ -60,13 +60,6 @@ Hi 👋, I'm **Abdul Khaliq**
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AbdulKhaliq918&theme=tokyonight&layout=compact)
 
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=AbdulKhaliq918&theme=tokyonight&no-bg=true&margin-w=5)
-
-## 📈 Top Contributed Repositories
-
-![](https://github-contributor-stats.vercel.app/api?username=AbdulKhaliq918&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
 ## ✍️ Random Dev Quote
 
