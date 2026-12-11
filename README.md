@@ -52,7 +52,9 @@
 
 - [**Pro Calculator**](https://pro-calculator-ak.vercel.app/): a React scientific calculator with history and keyboard support
 - [**Happy Birthday Wish**](https://happy-birthday-wish-ak.vercel.app/): a personalised birthday wish maker
-- Demo sites: IronPulse Gym (React, 3D scene), Land Interiors and BR Architects (Bootstrap)
+- [**IronPulse Gym**](https://ironpulse-gym-ak.vercel.app/): a React fitness site with a 3D scene and class booking (demo)
+- [**Land Interiors**](https://land-interiors-ak.vercel.app/): a Bootstrap interior design studio website (demo)
+- [**BR Architects**](https://br-architects-ak.vercel.app/): a Bootstrap architecture studio website (demo)
 
 ---
 
