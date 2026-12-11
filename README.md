@@ -2,17 +2,19 @@
 
 <p align="center">
   <a href="https://github.com/AbdulKhaliqdevv">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=48&lines=Full+Stack+Developer;Web+Developer;Mobile+App+Developer;Programmer;React.js+Developer;ASP.NET+Core+%2B+REST+APIs" alt="Full Stack Developer, Web Developer, Mobile App Developer, React.js Developer, ASP.NET Core and REST APIs" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=48&lines=Web+Developer;React+and+Next.js;ASP.NET+Core+%2B+REST+APIs;AI+Automation+with+n8n+and+MCP;Web+and+Mobile+Apps" alt="Web Developer, React and Next.js, ASP.NET Core and REST APIs, AI automation with n8n and MCP, web and mobile apps" />
   </a>
 </p>
 
 <p align="center">
-  I build responsive, scalable and user-friendly web and mobile applications.<br />
+  Web developer at InboxX.ai who builds business web and mobile applications,<br />
+  from the React interface to the ASP.NET Core API and the database.<br />
   BS Data Science student at the University of Agriculture, Faisalabad.
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/abdulkhaliq-dev"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://linktr.ee/abdulkhaliqdev"><img src="https://img.shields.io/badge/Linktree-43E55E?style=flat-square&logo=linktree&logoColor=white" alt="Linktree" /></a>
   <a href="mailto:abdulkhaliqdevv@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://instagram.com/abdulkhaliq.dev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://facebook.com/abdulkhaliq.dev"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
@@ -24,12 +26,33 @@
 
 ## About me
 
-- 💼 Part-time Frontend Developer at **InboxX.ai**, building React.js applications connected to ASP.NET Core Web APIs
+- 💼 Web Developer at **InboxX.ai** (remote, part-time) since January 2025
 - 🎓 BS Data Science student at the University of Agriculture, Faisalabad
-- 📱 Mobile app development
-- 🌱 Currently working on backend development, system design and AI integration (MCP)
-- 💬 Ask me about React.js, JavaScript, mobile apps, REST APIs, ASP.NET Core integration, SQL Server, PostgreSQL, MongoDB, Redis, MCP, Git and GitHub
+- 🧩 Building multi-client, role-based web and mobile apps with React, ASP.NET Core and SQL Server
+- 🤖 Working with AI automation: n8n workflows, MCP servers in .NET and RAG chat assistants
+- 🌱 Currently growing in backend development, system design and AI integration
+- 💬 Ask me about React.js, Next.js, ASP.NET Core, REST APIs, SQL Server, PostgreSQL, MongoDB, MCP, n8n, Docker, Git and GitHub
 - ⚡ I like turning ideas into real web applications with clean, maintainable code
+
+---
+
+## What I build at InboxX.ai
+
+- **WhatsApp CRM** (web and Android): a shared team inbox for customer chats on WhatsApp, with team access by plan and role-based rights
+- **Healthcare system** (web and mobile): clinic management for admin, doctor, receptionist and patient roles
+- **HRM** (web and mobile): employee attendance, leaves, payroll and payslips
+- **Slotify** (web and mobile): a multi-client appointment platform with an AI assistant on WhatsApp, Facebook and Instagram
+- **Top Bus Tours London**: a tour and ticket booking website with Stripe payments
+
+<sub>Work projects are listed by name only.</sub>
+
+---
+
+## Personal projects
+
+- [**Pro Calculator**](https://pro-calculator-ak.vercel.app/): a React scientific calculator with history and keyboard support
+- [**Happy Birthday Wish**](https://happy-birthday-wish-ak.vercel.app/): a personalised birthday wish maker
+- Demo sites: IronPulse Gym (React, 3D scene), Land Interiors and BR Architects (Bootstrap)
 
 ---
 
@@ -40,6 +63,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=flat-square&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwind-css&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
@@ -49,22 +73,27 @@
 ![.NET](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat-square&logo=.net&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 
-**Mobile and AI**<br />
-![Mobile App Development](https://img.shields.io/badge/Mobile_App_Development-0F172A?style=flat-square&logo=android&logoColor=3DDC84)
+**AI and automation**<br />
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-0F172A?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG_assistants-0F172A?style=flat-square)
+![Mobile App Development](https://img.shields.io/badge/Mobile_App_Development-0F172A?style=flat-square&logo=android&logoColor=3DDC84)
 
 **Databases and reporting**<br />
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![SSRS](https://img.shields.io/badge/SSRS-0F172A?style=flat-square)
 
 **Tools**<br />
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
@@ -80,14 +109,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=AbdulKhaliqdevv&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
-## Random dev quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
 </p>
 
 ---
