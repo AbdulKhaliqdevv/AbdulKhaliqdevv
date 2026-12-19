@@ -67,6 +67,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=flat-square&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwind-css&logoColor=white)
@@ -78,6 +79,8 @@
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat-square&logo=.net&logoColor=white)
 ![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC_%28Razor%29-5C2D91?style=flat-square&logo=.net&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity_Framework-5C2D91?style=flat-square&logo=.net&logoColor=white)
+![SignalR](https://img.shields.io/badge/SignalR-5C2D91?style=flat-square&logo=.net&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
@@ -99,37 +102,3 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![SSMS](https://img.shields.io/badge/SSMS-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![SSRS](https://img.shields.io/badge/SSRS-0F172A?style=flat-square)
-
-**Tools and deployment**<br />
-![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-
----
-
-## GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=AbdulKhaliqdevv&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AbdulKhaliqdevv&theme=tokyonight&hide_border=true&layout=compact" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AbdulKhaliqdevv&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AbdulKhaliqdevv&style=flat-square&color=22D3EE&label=Profile+views" alt="Profile views" />
-</p>
-
-<p align="center">
-  Let's build something together: <a href="mailto:abdulkhaliqdevv@gmail.com">abdulkhaliqdevv@gmail.com</a><br />
-  ⭐ From <b>Abdul Khaliq</b>
-</p>
