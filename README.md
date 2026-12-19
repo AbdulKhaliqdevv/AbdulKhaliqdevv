@@ -50,11 +50,15 @@
 
 ## Personal projects
 
-- [**Pro Calculator**](https://pro-calculator-ak.vercel.app/): a React scientific calculator with history and keyboard support
-- [**Happy Birthday Wish**](https://happy-birthday-wish-ak.vercel.app/): a personalised birthday wish maker
-- [**IronPulse Gym**](https://ironpulse-gym-ak.vercel.app/): a React fitness site with a 3D scene and class booking (demo)
-- [**Land Interiors**](https://land-interiors-ak.vercel.app/): a Bootstrap interior design studio website (demo)
-- [**BR Architects**](https://br-architects-ak.vercel.app/): a Bootstrap architecture studio website (demo)
+| Project | What it is | Links |
+|---|---|---|
+| **IronPulse Gym** | React + Vite fitness site with a lazy-loaded 3D scene, class booking, fitness tools and forms (demo) | [Live](https://ironpulse-gym-ak.vercel.app/) · [Code](https://github.com/AbdulKhaliqdevv/ironpulse-gym) |
+| **Pro Calculator** | React scientific calculator with a safe expression parser, history, memory, keyboard support and unit tests | [Live](https://pro-calculator-ak.vercel.app/) · [Code](https://github.com/AbdulKhaliqdevv/pro-calculator) |
+| **Land Interiors** | Bootstrap 5 interior design studio website with a working contact form (demo) | [Live](https://land-interiors-ak.vercel.app/) · [Code](https://github.com/AbdulKhaliqdevv/land-interiors) |
+| **BR Architects** | Bootstrap 5 architecture studio website with a contact form and WhatsApp widget (demo) | [Live](https://br-architects-ak.vercel.app/) · [Code](https://github.com/AbdulKhaliqdevv/br-architects) |
+| **Happy Birthday Wish** | Personalised birthday wish maker with themes, animated gift box, confetti and cake | [Live](https://happy-birthday-wish-ak.vercel.app/) · [Code](https://github.com/AbdulKhaliqdevv/happy-birthday-wish) |
+
+<sub>Land Interiors and BR Architects are fictional demo studios.</sub>
 
 ---
 
@@ -102,3 +106,24 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![SSMS](https://img.shields.io/badge/SSMS-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![SSRS](https://img.shields.io/badge/SSRS-0F172A?style=flat-square)
+
+**Tools and deployment**<br />
+![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AbdulKhaliqdevv&style=flat-square&color=22D3EE&label=Profile+views" alt="Profile views" />
+</p>
+
+<p align="center">
+  Let's build something together: <a href="mailto:abdulkhaliqdevv@gmail.com">abdulkhaliqdevv@gmail.com</a><br />
+  ⭐ From <b>Abdul Khaliq</b>
+</p>
