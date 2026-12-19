@@ -50,13 +50,16 @@
 
 ## Personal projects
 
-| Project | What it is | Links |
-|---|---|---|
-| **IronPulse Gym** | React + Vite fitness site with a lazy-loaded 3D scene, class booking, fitness tools and forms (demo) | [Live](https://ironpulse-gym-ak.vercel.app/) · [Code](https://github.com/AbdulKhaliqdevv/ironpulse-gym) |
-| **Pro Calculator** | React scientific calculator with a safe expression parser, history, memory, keyboard support and unit tests | [Live](https://pro-calculator-ak.vercel.app/) · [Code](https://github.com/AbdulKhaliqdevv/pro-calculator) |
-| **Land Interiors** | Bootstrap 5 interior design studio website with a working contact form (demo) | [Live](https://land-interiors-ak.vercel.app/) · [Code](https://github.com/AbdulKhaliqdevv/land-interiors) |
-| **BR Architects** | Bootstrap 5 architecture studio website with a contact form and WhatsApp widget (demo) | [Live](https://br-architects-ak.vercel.app/) · [Code](https://github.com/AbdulKhaliqdevv/br-architects) |
-| **Happy Birthday Wish** | Personalised birthday wish maker with themes, animated gift box, confetti and cake | [Live](https://happy-birthday-wish-ak.vercel.app/) · [Code](https://github.com/AbdulKhaliqdevv/happy-birthday-wish) |
+- **IronPulse Gym** (demo): React + Vite fitness site with a lazy-loaded 3D scene, class booking, fitness tools and forms<br />
+  [Live site](https://ironpulse-gym-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/ironpulse-gym)
+- **Pro Calculator**: React scientific calculator with a safe expression parser, history, memory, keyboard support and unit tests<br />
+  [Live site](https://pro-calculator-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/pro-calculator)
+- **Land Interiors** (demo): Bootstrap 5 interior design studio website with a working contact form<br />
+  [Live site](https://land-interiors-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/land-interiors)
+- **BR Architects** (demo): Bootstrap 5 architecture studio website with a contact form and WhatsApp widget<br />
+  [Live site](https://br-architects-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/br-architects)
+- **Happy Birthday Wish**: personalised birthday wish maker with themes, animated gift box, confetti and cake<br />
+  [Live site](https://happy-birthday-wish-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/happy-birthday-wish)
 
 <sub>Land Interiors and BR Architects are fictional demo studios.</sub>
 
