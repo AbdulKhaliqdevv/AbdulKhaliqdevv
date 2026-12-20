@@ -20,7 +20,9 @@
   <a href="https://facebook.com/abdulkhaliq.dev"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
-<!-- When the portfolio is deployed, add a "Portfolio" badge link here. -->
+<p align="center">
+  <a href="https://abdulkhaliq-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-abdulkhaliq--dev.vercel.app-22D3EE?style=for-the-badge&logo=vercel&logoColor=0B1220&labelColor=0B1220" alt="Portfolio" /></a>
+</p>
 
 ---
 
@@ -43,7 +45,6 @@
 - **HRM** (web and mobile): employee attendance, leaves, payroll and payslips
 - **Slotify** (web and mobile): a multi-client appointment platform with an AI assistant on WhatsApp, Facebook and Instagram
 - **Top Bus Tours London**: a tour and ticket booking website with Stripe payments
-
 
 ---
 
