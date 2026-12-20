@@ -50,13 +50,13 @@
 
 ## Personal projects
 
-- **IronPulse Gym** (demo): React + Vite fitness site with a lazy-loaded 3D scene, class booking, fitness tools and forms<br />
+- **IronPulse Gym** (demo): React + Vite fitness website with a 3D scene and class booking<br />
   [Live site](https://ironpulse-gym-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/ironpulse-gym)
-- **Pro Calculator**: React scientific calculator with a safe expression parser, history, memory, keyboard support and unit tests<br />
+- **Pro Calculator**: React scientific calculator with history, memory and keyboard support<br />
   [Live site](https://pro-calculator-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/pro-calculator)
-- **Land Interiors** (demo): Bootstrap 5 interior design studio website with a working contact form<br />
+- **Land Interiors** (demo): Bootstrap 5 interior design studio website<br />
   [Live site](https://land-interiors-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/land-interiors)
-- **BR Architects** (demo): Bootstrap 5 architecture studio website with a contact form and WhatsApp widget<br />
+- **BR Architects** (demo): Bootstrap 5 architecture studio website with a WhatsApp widget<br />
   [Live site](https://br-architects-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/br-architects)
 - **Happy Birthday Wish**: personalised birthday wish maker with themes, animated gift box, confetti and cake<br />
   [Live site](https://happy-birthday-wish-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/happy-birthday-wish)
