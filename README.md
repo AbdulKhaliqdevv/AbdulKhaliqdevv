@@ -61,7 +61,6 @@
 - **Happy Birthday Wish**: personalised birthday wish maker with themes, animated gift box, confetti and cake<br />
   [Live site](https://happy-birthday-wish-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/happy-birthday-wish)
 
-
 ---
 
 ## Tech stack
