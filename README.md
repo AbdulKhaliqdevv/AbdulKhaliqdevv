@@ -44,7 +44,6 @@
 - **Slotify** (web and mobile): a multi-client appointment platform with an AI assistant on WhatsApp, Facebook and Instagram
 - **Top Bus Tours London**: a tour and ticket booking website with Stripe payments
 
-<sub>Work projects are listed by name only.</sub>
 
 ---
 
@@ -61,7 +60,6 @@
 - **Happy Birthday Wish**: personalised birthday wish maker with themes, animated gift box, confetti and cake<br />
   [Live site](https://happy-birthday-wish-ak.vercel.app/) · [Source code](https://github.com/AbdulKhaliqdevv/happy-birthday-wish)
 
-<sub>Land Interiors and BR Architects are fictional demo studios.</sub>
 
 ---
 
